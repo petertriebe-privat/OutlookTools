@@ -1,0 +1,7 @@
+# Gemini / Agent workspace
+.agent/
+.gemini/
+
+# Temporary files
+*.json.tmp
+*.log
